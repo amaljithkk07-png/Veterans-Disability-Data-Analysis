@@ -1,6 +1,6 @@
 **VETERANS DISABILITY COMPENSATION ANALYSIS**
 
-**Project Documentation – README**
+**README**
 
 **Project Title:** Veterans Disability Compensation Analysis
 
